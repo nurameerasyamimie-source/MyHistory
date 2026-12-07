@@ -2472,5 +2472,70 @@ footer strong {
 
 }
 
+/* =========================================
+   EDUCATION SUMMARY TABLE
+   ========================================= */
 
+.education-table-section {
+    padding: 90px 10%;
+    background: #EEE5DA;
+}
+
+.education-table-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 65px);
+    line-height: 1.1;
+    color: var(--espresso);
+    margin: 20px 0 35px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.education-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--cream);
+    border: 1px solid var(--taupe);
+}
+
+.education-table th,
+.education-table td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--taupe);
+    color: var(--espresso);
+    font-size: 13px;
+}
+
+.education-table thead th {
+    background: var(--burgundy);
+    color: var(--cream);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.education-table tbody tr:hover {
+    background: #FBF8F3;
+}
+
+.education-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 768px) {
+    .education-table-section {
+        padding: 70px 7%;
+    }
+
+    .education-table th,
+    .education-table td {
+        padding: 12px 14px;
+        font-size: 12px;
+    }
+}
 
